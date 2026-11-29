@@ -215,8 +215,14 @@ class XivQuestScraper:
 
         currency_qty = int(quest['CurrencyRewardCount'])
         if currency_qty:
+            currency_item = self.sheets['Item'].byId(quest['CurrencyReward'])
             rewards['currency'] = {
-                'item': self.sheets['Item'].byId(quest['CurrencyReward']),
+                'item': {
+                    'id': currency_item['#'],
+                    'name': currency_item['Name'],
+                    'plural': currency_item['Plural'],
+                    'icon': currency_item['Icon'],
+                },
                 'count': currency_qty,
             }
 
