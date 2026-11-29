@@ -25,7 +25,7 @@ layout: with-nav
                 <th style="width: 5em">No.</th>
               {% endif %}
               <th>Quest</th>
-              <th></th>
+              <th id="quest-table-header-level">Level</th>
               <th style="width: 20em">Location</th>
               <th>Unlocks</th>
               <th>Requires</th>
@@ -86,7 +86,12 @@ layout: with-nav
             </div>
           </td>
           <!-- level -->
-          <td class="clickable" onclick="toggleDetail({{quest.rowId}})" title="{{quest.rewards.xp.avg}} XP">
+          <td class="clickable" 
+              onclick="toggleDetail({{quest.rowId}})" 
+              data-xp="{{quest.rewards.xp.avg}}" 
+              title="{{quest.rewards.xp.avg}} XP"
+              id="level-{{quest.rowId}}"
+              >
               Lv.{{quest.level}}
           </td>
           <!-- issuer -->
@@ -203,18 +208,32 @@ function setShowFinished(value) {
 function updateRows() {
   const rows = document.getElementsByClassName("quest-row");
   const tbody = rows[0].parentNode
+
+  var xp = 0
   for (const row of rows) {
     const checkbox = document.getElementById(`completed-${row.dataset.rowid}`)
     const isFinished = isQuestFinished(row.dataset.rowid)
 
+    const levelTd = document.getElementById(`level-${row.dataset.rowid}`)
+    const quest_xp = Number(levelTd.dataset.xp)
+    levelTd.setAttribute('title', `${xp.toLocaleString()} XP`)
+
     if (isFinished) {
         row.classList.add("is-finished")
         checkbox.checked = true
+        if (quest_xp) {
+          xp += quest_xp
+        }
     } else {
         row.classList.remove("is-finished")
         checkbox.checked = false
+        if (quest_xp) {
+          xp += quest_xp
+        }
     }
   }
+  const levelHeader = document.getElementById("quest-table-header-level");
+  levelHeader.setAttribute('title', `${xp.toLocaleString()} XP`)
 
   const requireds = document.getElementsByClassName("quest-req");
   for (const row of requireds) {
