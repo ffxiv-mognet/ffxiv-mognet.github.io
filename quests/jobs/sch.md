@@ -4,11 +4,30 @@ expansion: Job Quests
 title: Scholar/Arcanist
 permalink: /quests/jobs/scholar
 quests:
+  - name: So You Want to Be an Arcanist
+    level: 1
+    rowId: 65987
+    questId: ClsAcn001_00451
+    genre:
+      id: '0'
+      name: ''
+    icon: '71140'
+    issuer:
+      location: Limsa Lominsa Lower Decks
+      coords: (4.5, 11.2)
+      name: Murie
+    steps: []
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    partQuestNo: 1
   - name: Way of the Arcanist
     level: 1
     rowId: 65988
     questId: ClsAcn011_00452
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -18,12 +37,34 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim.
-    partQuestNo: 1
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '1'
+        avg: 400
+      items:
+        - item:
+            name: Weathered Grimoire
+            id: '2142'
+            icon: '33401'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+    partQuestNo: 2
   - name: My First Grimoire
     level: 1
     rowId: 65990
     questId: ClsAcn021_00454
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -42,12 +83,23 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 2
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '1'
+        avg: 400
+      gil: 115
+    partQuestNo: 3
   - name: What's in the Box
     level: 5
     rowId: 65991
     questId: ClsAcn050_00455
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -72,12 +124,94 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 3
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '5'
+        avg: 1400
+      items:
+        - item:
+            name: Leather Grimoire
+            id: '2143'
+            icon: '33402'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Custom-made Robe of Casting
+            id: '3007'
+            icon: '42308'
+            ilvl: '6'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+        - item:
+            name: Hempen Hat
+            id: '2655'
+            icon: '41015'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Bone Ring
+            id: '4421'
+            icon: '54432'
+            ilvl: '9'
+            level: '9'
+            category:
+              id: '43'
+              name: Ring
+              icon: '60135'
+          count: 1
+        - item:
+            name: Copper Wristlets
+            id: '4091'
+            icon: '55601'
+            ilvl: '8'
+            level: '8'
+            category:
+              id: '42'
+              name: Bracelets
+              icon: '60134'
+          count: 1
+        - item:
+            name: Allagan Tin Piece
+            id: '5823'
+            icon: '26001'
+            ilvl: '5'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 5
+    partQuestNo: 4
   - name: Tactical Planning
     level: 10
-    rowId: 65993
-    questId: ClsAcn101_00457
-    genre: Arcanist Quests
+    rowId: 65992
+    questId: ClsAcn100_00456
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -105,17 +239,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 14
       timeLimit: 30
-    partQuestNo: 4
-
-
+      id: '50'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '10'
+        avg: 3420
+      items:
+        - item:
+            name: Engraved Leather Grimoire
+            id: '2145'
+            icon: '33402'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Amateur's Dalmatica
+            id: '3015'
+            icon: '42017'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Amateur's Hempen Coif
+            id: '2661'
+            icon: '41527'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Hempen Dress Gloves
+            id: '3538'
+            icon: '44159'
+            ilvl: '11'
+            level: '11'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Amateur's Duckbills
+            id: '3769'
+            icon: '46109'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 2
+    partQuestNo: 5
   - name: Topaz Teachings
     level: 15
     rowId: 66639
     questId: ClsAcn149_01103
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -128,17 +355,27 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     unlocks:
       - id: '25803'
         name: Summon Topaz
         icon: '517'
         type: action
-    partQuestNo: 5
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '15'
+        avg: 2880
+    partQuestNo: 6
   - name: Over the Rails
     level: 15
     rowId: 65994
     questId: ClsAcn150_00458
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -160,15 +397,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 19
       timeLimit: 30
-    partQuestNo: 6
+      id: '51'
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '15'
+        avg: 2880
+      items:
+        - item:
+            name: Hard Leather Grimoire
+            id: '2147'
+            icon: '33405'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Cotton Cowl
+            id: '3024'
+            icon: '43610'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Hard Leather Ringbands
+            id: '3547'
+            icon: '48239'
+            ilvl: '16'
+            level: '16'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Cotton Tights
+            id: '3327'
+            icon: '45083'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Hard Leather Boots
+            id: '3777'
+            icon: '46139'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 2
+    partQuestNo: 7
   - name: Pincer Maneuver
     level: 20
     rowId: 65995
     questId: ClsAcn200_00459
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -196,15 +528,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 24
       timeLimit: 30
-    partQuestNo: 7
+      id: '52'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      items:
+        - item:
+            name: Engraved Hard Leather Grimoire
+            id: '2149'
+            icon: '33405'
+            ilvl: '20'
+            level: '20'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Altered Cotton Dalmatica
+            id: '27666'
+            icon: '42657'
+            ilvl: '18'
+            level: '18'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Ash Mask (Lapis Lazuli)
+            id: '2703'
+            icon: '40415'
+            ilvl: '20'
+            level: '20'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Cotton Dress Gloves
+            id: '3568'
+            icon: '44076'
+            ilvl: '21'
+            level: '21'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Cotton Dress Shoes
+            id: '3800'
+            icon: '46194'
+            ilvl: '22'
+            level: '22'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 5
+    partQuestNo: 8
   - name: Grimoire Fandango
     level: 25
     rowId: 65996
     questId: ClsAcn250_00460
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -244,12 +671,106 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 8
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '25'
+        avg: 8160
+      items:
+        - item:
+            name: Yew Picatrix
+            id: '2151'
+            icon: '33407'
+            ilvl: '22'
+            level: '22'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Cotton Halfrobe
+            id: '3050'
+            icon: '42154'
+            ilvl: '21'
+            level: '21'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Goatskin Ringbands
+            id: '3581'
+            icon: '48240'
+            ilvl: '26'
+            level: '26'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Altered Goatskin Moccasins
+            id: '27667'
+            icon: '49075'
+            ilvl: '26'
+            level: '26'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Silver Spectacles
+            id: '2728'
+            icon: '40881'
+            ilvl: '25'
+            level: '25'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 9
   - name: Sinking Doesmaga
     level: 30
     rowId: 65997
     questId: ClsAcn300_00461
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -283,23 +804,115 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Hand over the leather satchel to Thubyrgeim.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 34
       timeLimit: 30
+      id: '53'
     unlocks:
       - id: '172'
         name: Ruin II
         icon: '502'
         type: action
-    partQuestNo: 9
-
-
-
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '30'
+        avg: 12480
+      items:
+        - item:
+            name: Engraved Goatskin Grimoire
+            id: '2160'
+            icon: '33410'
+            ilvl: '30'
+            level: '30'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Velveteen Bliaud
+            id: '27669'
+            icon: '42663'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Altered Velveteen Hose
+            id: '27671'
+            icon: '47275'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Velveteen Gloves
+            id: '27670'
+            icon: '44734'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Toadskin Boots
+            id: '27672'
+            icon: '49071'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 3
+    partQuestNo: 10
   - name: Forgotten but Not Gone
     level: 30
     rowId: 66633
     questId: JobSch300_01097
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -318,9 +931,13 @@ quests:
       - location: Limsa Lominsa Upper Decks
         coords: (11.1, 6.2)
         name: Speak with Alka Zolka at the Marauders' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 34
       timeLimit: 30
+      id: '83'
     unlocks:
       - id: '185'
         name: Adloquium
@@ -328,17 +945,37 @@ quests:
         type: action
     requires:
       - name: Sylph-management
+        link: /quests/msq/realm-reborn/part2
         level: 20
         rowId: 66049
         questId: ManFst304_00513
         genre: Seventh Umbral Era
         icon: '71000'
-    partQuestNo: 10
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '30'
+        avg: 12480
+      items:
+        - item:
+            name: Soul of the Scholar
+            id: '4550'
+            icon: '26011'
+            ilvl: '30'
+            level: '30'
+            category:
+              id: '62'
+              name: Soul Crystal
+              icon: '60157'
+          count: 1
+    partQuestNo: 11
   - name: The Last Remnants
     level: 35
     rowId: 66634
     questId: JobSch350_01098
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -354,17 +991,27 @@ quests:
       - location: Limsa Lominsa Upper Decks
         coords: (11.1, 6.2)
         name: Speak with Alka Zolka.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     unlocks:
       - id: '186'
         name: Succor
         icon: '2802'
         type: action
-    partQuestNo: 11
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '35'
+        avg: 15840
+    partQuestNo: 12
   - name: The Consequences of Anger
     level: 40
     rowId: 66635
     questId: JobSch400_01099
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -380,15 +1027,26 @@ quests:
       - location: Limsa Lominsa Upper Decks
         coords: (11.1, 6.2)
         name: Speak with Alka Zolka at the Marauders' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 44
       timeLimit: 30
-    partQuestNo: 12
+      id: '84'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '40'
+        avg: 21560
+    partQuestNo: 13
   - name: In the Image of the Ancients
     level: 45
     rowId: 66636
     questId: JobSch450_01100
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -416,12 +1074,22 @@ quests:
       - location: Limsa Lominsa Upper Decks
         coords: (11.1, 6.2)
         name: Speak with Alka Zolka at the Marauders' Guild.
-    partQuestNo: 13
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '45'
+        avg: 11880
+    partQuestNo: 14
   - name: For Your Fellow Man
     level: 45
     rowId: 66637
     questId: JobSch451_01101
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -440,17 +1108,27 @@ quests:
       - location: Limsa Lominsa Upper Decks
         coords: (11.1, 6.2)
         name: Speak with Alka Zolka at the Marauders' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     unlocks:
       - id: '189'
         name: Lustrate
         icon: '2805'
         type: action
-    partQuestNo: 14
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '45'
+        avg: 11880
+    partQuestNo: 15
   - name: The Beast Within
     level: 50
     rowId: 66638
     questId: JobSch500_01102
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -472,9 +1150,13 @@ quests:
       - location: Upper La Noscea
         coords: (26.1, 22.7)
         name: Speak with Surito Carito.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 50
       timeLimit: 30
+      id: '85'
     unlocks:
       - id: '188'
         name: Sacred Soil
@@ -483,12 +1165,42 @@ quests:
       - id: 600
         name: Flying Colors I
         type: achievement
-    partQuestNo: 15
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '50'
+        avg: 46800
+      items:
+        - item:
+            name: Scholar's Gown
+            id: '3228'
+            icon: '42325'
+            ilvl: '55'
+            level: '50'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+        - item:
+            name: Argute Attire Coffer (IL 90)
+            id: '20651'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 16
   - name: The Green Death
     level: 50
     rowId: 67207
     questId: JobSch501_01671
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -507,19 +1219,31 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Deliver the outer keystone to Surito Carito.
+    expansion:
+      id: '1'
+      name: Heavensward
     requires:
       - name: Before the Dawn
+        link: /quests/msq/realm-reborn/part6
         level: 50
         rowId: 65964
         questId: GaiUse616_00428
         genre: Seventh Astral Era
         icon: '71000'
-    partQuestNo: 16
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '50'
+        avg: 46800
+      gil: 1078
+    partQuestNo: 18
   - name: Quarantine
     level: 52
     rowId: 67208
     questId: JobSch520_01672
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -535,20 +1259,32 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Deliver the grand keystone to Surito Carito.
+    expansion:
+      id: '1'
+      name: Heavensward
     soloDuty:
       levelSync: 54
       timeLimit: 30
+      id: '113'
     unlocks:
       - id: '3583'
         name: Indomitability
         icon: '2806'
         type: action
-    partQuestNo: 17
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '52'
+        avg: 48360
+      gil: 676
+    partQuestNo: 19
   - name: False Friends
     level: 54
     rowId: 67209
     questId: JobSch540_01673
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -573,17 +1309,28 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Deliver the empty amphora to Surito Carito.
+    expansion:
+      id: '1'
+      name: Heavensward
     unlocks:
       - id: '3584'
         name: Broil
         icon: '2807'
         type: action
-    partQuestNo: 18
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '54'
+        avg: 49920
+      gil: 1013
+    partQuestNo: 20
   - name: Ooh Rah
     level: 56
     rowId: 67210
     questId: JobSch560_01674
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -595,30 +1342,40 @@ quests:
         name: Speak with Halga Tolga.
       - location: Upper La Noscea
         coords: (29.5, 25.7)
-        name: "With the chat mode in <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Say<UIGlow>01</UIGlow><UIForeground>01</UIForeground>,\
-          \ enter \u201Ccome hells or high water\u201D to show your resolve to Halga\
-          \ Tolga."
+        name: "With the chat mode in **Say**, enter \u201Ccome hells or high water\u201D\
+          \ to show your resolve to Halga Tolga."
       - location: Upper La Noscea
         coords: (29.5, 25.7)
-        name: "With the chat mode in <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Say<UIGlow>01</UIGlow><UIForeground>01</UIForeground>,\
-          \ enter \u201Ccome hells or high water\u201D again to appease Halga Tolga."
+        name: "With the chat mode in **Say**, enter \u201Ccome hells or high water\u201D\
+          \ again to appease Halga Tolga."
       - location: Upper La Noscea
         coords: (35.5, 24.1)
         name: Mock the Mamool Ja leader with a /laugh and defend yourself if he attacks.
       - location: Upper La Noscea
         coords: (29.5, 25.7)
         name: Report to Halga Tolga.
+    expansion:
+      id: '1'
+      name: Heavensward
     unlocks:
       - id: '3585'
         name: Deployment Tactics
         icon: '2808'
         type: action
-    partQuestNo: 19
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '56'
+        avg: 51480
+      gil: 650
+    partQuestNo: 21
   - name: Unseen
     level: 58
     rowId: 67211
     questId: JobSch580_01675
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -636,21 +1393,32 @@ quests:
         name: Speak with Soubinie.
       - location: Coerthas Western Highlands
         coords: (31.5, 7.5)
-        name: Search the <Emphasis>North Star</Emphasis> on the Coerthas River.
+        name: Search the *North Star* on the Coerthas River.
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Deliver the sack of void scholar's effects to Surito Carito.
+    expansion:
+      id: '1'
+      name: Heavensward
     unlocks:
       - id: '3586'
         name: Emergency Tactics
         icon: '2809'
         type: action
-    partQuestNo: 20
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '58'
+        avg: 53040
+      gil: 2108
+    partQuestNo: 22
   - name: Forward, the Royal Marines
     level: 60
     rowId: 67212
     questId: JobSch600_01676
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -672,9 +1440,13 @@ quests:
       - location: Upper La Noscea
         coords: (31.3, 22.8)
         name: Speak with Surito Carito.
+    expansion:
+      id: '1'
+      name: Heavensward
     soloDuty:
       levelSync: 60
       timeLimit: 30
+      id: '135'
     unlocks:
       - id: '3587'
         name: Dissipation
@@ -683,12 +1455,32 @@ quests:
       - id: 1149
         name: Flying Colors II
         type: achievement
-    partQuestNo: 21
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '60'
+        avg: 100000
+      gil: 1149
+      items:
+        - item:
+            name: Savant's Attire Coffer (IL 210)
+            id: '20664'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 23
   - name: The Vanishing Act
     level: 60
     rowId: 68459
     questId: JobSch601_02923
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -707,19 +1499,31 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Report to Surito Carito near the Wanderer's Palace.
+    expansion:
+      id: '2'
+      name: Stormblood
     requires:
       - name: The Far Edge of Fate
+        link: /quests/msq/heavensward/part4
         level: 60
         rowId: 67895
         questId: HeaVng104_02359
         genre: Post-Dragonsong War
         icon: '71000'
-    partQuestNo: 22
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '60'
+        avg: 100000
+      gil: 1873
+    partQuestNo: 24
   - name: A Safe Place to Hide
     level: 63
     rowId: 68460
     questId: JobSch630_02924
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: Upper La Noscea
@@ -750,12 +1554,23 @@ quests:
       - location: South Shroud
         coords: (17.0, 28.7)
         name: Speak with Alka Zolka at Camp Tranquil.
-    partQuestNo: 23
+    expansion:
+      id: '2'
+      name: Stormblood
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '63'
+        avg: 103000
+      gil: 1809
+    partQuestNo: 25
   - name: In Loving Memory
     level: 65
     rowId: 68461
     questId: JobSch650_02925
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: South Shroud
@@ -771,15 +1586,27 @@ quests:
       - location: South Shroud
         coords: (17.0, 28.7)
         name: Speak with Alka Zolka at Camp Tranquil.
+    expansion:
+      id: '2'
+      name: Stormblood
     soloDuty:
       levelSync: 67
       timeLimit: 30
-    partQuestNo: 24
+      id: '176'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '65'
+        avg: 105000
+      gil: 1857
+    partQuestNo: 26
   - name: The Chase
     level: 68
     rowId: 68462
     questId: JobSch680_02926
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: South Shroud
@@ -804,12 +1631,23 @@ quests:
       - location: South Shroud
         coords: (17.0, 28.7)
         name: Report to Alka Zolka at Camp Tranquil.
-    partQuestNo: 25
+    expansion:
+      id: '2'
+      name: Stormblood
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '68'
+        avg: 108000
+      gil: 1943
+    partQuestNo: 27
   - name: Our Unsung Heroes
     level: 70
     rowId: 68463
     questId: JobSch700_02927
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71140'
     issuer:
       location: South Shroud
@@ -837,6 +1675,9 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Speak with Alka Zolka.
+    expansion:
+      id: '2'
+      name: Stormblood
     soloDuty:
       levelSync: 70
       id: '5014'
@@ -848,12 +1689,32 @@ quests:
       - id: 1805
         name: Flying Colors III
         type: achievement
-    partQuestNo: 26
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '70'
+        avg: 216000
+      gil: 3000
+      items:
+        - item:
+            name: Orator's Attire Coffer (IL 290)
+            id: '20282'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 28
   - name: True Beauty
     level: 80
     rowId: 68754
     questId: LucKbc009_03218
-    genre: Scholar Quests
+    genre:
+      id: '185'
+      name: Scholar Quests
     icon: '71020'
     issuer:
       location: Limsa Lominsa Upper Decks
@@ -887,24 +1748,72 @@ quests:
       - location: Upper La Noscea
         coords: (25.6, 22.3)
         name: Speak with Surito Carito.
+    expansion:
+      id: '3'
+      name: Shadowbringers
     unlocks:
       - id: 2314
         name: Flying Colors IV
         type: achievement
     requires:
       - name: The Soul of Temperance
+        link: /quests/role/shadowbringers/healer
         level: 80
         rowId: 68808
         questId: LucKba251_03272
         genre: Healer Role Quests (Shadowbringers)
         icon: '71140'
       - name: Shadowbringers
+        link: /quests/msq/shadowbringers/part2
         level: 80
         rowId: 69190
         questId: LucKmf111_03654
         genre: Shadowbringers
         icon: '71000'
-    partQuestNo: 27
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '80'
+        avg: 448800
+      gil: 2990
+      items:
+        - item:
+            name: Piety Materia VII
+            id: '25186'
+            icon: '20273'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+        - item:
+            name: Savage Aim Materia VII
+            id: '25188'
+            icon: '20274'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+        - item:
+            name: Savage Might Materia VII
+            id: '25189'
+            icon: '20274'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+    partQuestNo: 29
+genre:
+  genreId: '185'
+  name: Scholar Quests
 
 
 

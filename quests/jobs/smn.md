@@ -4,13 +4,30 @@ expansion: Job Quests
 title: Summoner
 permalink: /quests/jobs/summoner
 quests:
-
-quests:
+  - name: So You Want to Be an Arcanist
+    level: 1
+    rowId: 65987
+    questId: ClsAcn001_00451
+    genre:
+      id: '0'
+      name: ''
+    icon: '71140'
+    issuer:
+      location: Limsa Lominsa Lower Decks
+      coords: (4.5, 11.2)
+      name: Murie
+    steps: []
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    partQuestNo: 1
   - name: Way of the Arcanist
     level: 1
     rowId: 65988
     questId: ClsAcn011_00452
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -20,12 +37,34 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim.
-    partQuestNo: 1
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '1'
+        avg: 400
+      items:
+        - item:
+            name: Weathered Grimoire
+            id: '2142'
+            icon: '33401'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+    partQuestNo: 2
   - name: My First Grimoire
     level: 1
     rowId: 65990
     questId: ClsAcn021_00454
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -44,12 +83,23 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 2
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '1'
+        avg: 400
+      gil: 115
+    partQuestNo: 3
   - name: What's in the Box
     level: 5
     rowId: 65991
     questId: ClsAcn050_00455
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -74,12 +124,94 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 3
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '5'
+        avg: 1400
+      items:
+        - item:
+            name: Leather Grimoire
+            id: '2143'
+            icon: '33402'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Custom-made Robe of Casting
+            id: '3007'
+            icon: '42308'
+            ilvl: '6'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+        - item:
+            name: Hempen Hat
+            id: '2655'
+            icon: '41015'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Bone Ring
+            id: '4421'
+            icon: '54432'
+            ilvl: '9'
+            level: '9'
+            category:
+              id: '43'
+              name: Ring
+              icon: '60135'
+          count: 1
+        - item:
+            name: Copper Wristlets
+            id: '4091'
+            icon: '55601'
+            ilvl: '8'
+            level: '8'
+            category:
+              id: '42'
+              name: Bracelets
+              icon: '60134'
+          count: 1
+        - item:
+            name: Allagan Tin Piece
+            id: '5823'
+            icon: '26001'
+            ilvl: '5'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 5
+    partQuestNo: 4
   - name: Tactical Planning
     level: 10
-    rowId: 65993
-    questId: ClsAcn101_00457
-    genre: Arcanist Quests
+    rowId: 65992
+    questId: ClsAcn100_00456
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -107,17 +239,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 14
       timeLimit: 30
-    partQuestNo: 4
-
-
+      id: '50'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '10'
+        avg: 3420
+      items:
+        - item:
+            name: Engraved Leather Grimoire
+            id: '2145'
+            icon: '33402'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Amateur's Dalmatica
+            id: '3015'
+            icon: '42017'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Amateur's Hempen Coif
+            id: '2661'
+            icon: '41527'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Hempen Dress Gloves
+            id: '3538'
+            icon: '44159'
+            ilvl: '11'
+            level: '11'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Amateur's Duckbills
+            id: '3769'
+            icon: '46109'
+            ilvl: '10'
+            level: '10'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '2'
+            name: Ash Grey
+            color: '11315362'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 2
+    partQuestNo: 5
   - name: Topaz Teachings
     level: 15
     rowId: 66639
     questId: ClsAcn149_01103
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -130,17 +355,27 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     unlocks:
       - id: '25803'
         name: Summon Topaz
         icon: '517'
         type: action
-    partQuestNo: 5
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '15'
+        avg: 2880
+    partQuestNo: 6
   - name: Over the Rails
     level: 15
     rowId: 65994
     questId: ClsAcn150_00458
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -162,15 +397,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 19
       timeLimit: 30
-    partQuestNo: 6
+      id: '51'
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '15'
+        avg: 2880
+      items:
+        - item:
+            name: Hard Leather Grimoire
+            id: '2147'
+            icon: '33405'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Cotton Cowl
+            id: '3024'
+            icon: '43610'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Hard Leather Ringbands
+            id: '3547'
+            icon: '48239'
+            ilvl: '16'
+            level: '16'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Cotton Tights
+            id: '3327'
+            icon: '45083'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Hard Leather Boots
+            id: '3777'
+            icon: '46139'
+            ilvl: '15'
+            level: '15'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '9'
+            name: Rolanberry Red
+            color: '5969705'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 2
+    partQuestNo: 7
   - name: Pincer Maneuver
     level: 20
     rowId: 65995
     questId: ClsAcn200_00459
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -198,15 +528,110 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Speak with Thubyrgeim at the Arcanists' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 24
       timeLimit: 30
-    partQuestNo: 7
+      id: '52'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      items:
+        - item:
+            name: Engraved Hard Leather Grimoire
+            id: '2149'
+            icon: '33405'
+            ilvl: '20'
+            level: '20'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Altered Cotton Dalmatica
+            id: '27666'
+            icon: '42657'
+            ilvl: '18'
+            level: '18'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Ash Mask (Lapis Lazuli)
+            id: '2703'
+            icon: '40415'
+            ilvl: '20'
+            level: '20'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Cotton Dress Gloves
+            id: '3568'
+            icon: '44076'
+            ilvl: '21'
+            level: '21'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Cotton Dress Shoes
+            id: '3800'
+            icon: '46194'
+            ilvl: '22'
+            level: '22'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 5
+    partQuestNo: 8
   - name: Grimoire Fandango
     level: 25
     rowId: 65996
     questId: ClsAcn250_00460
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -246,12 +671,106 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Report to Thubyrgeim at the Arcanists' Guild.
-    partQuestNo: 8
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '25'
+        avg: 8160
+      items:
+        - item:
+            name: Yew Picatrix
+            id: '2151'
+            icon: '33407'
+            ilvl: '22'
+            level: '22'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Cotton Halfrobe
+            id: '3050'
+            icon: '42154'
+            ilvl: '21'
+            level: '21'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Goatskin Ringbands
+            id: '3581'
+            icon: '48240'
+            ilvl: '26'
+            level: '26'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Altered Goatskin Moccasins
+            id: '27667'
+            icon: '49075'
+            ilvl: '26'
+            level: '26'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Silver Spectacles
+            id: '2728'
+            icon: '40881'
+            ilvl: '25'
+            level: '25'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '48'
+            name: Olive Green
+            color: '4936242'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 9
   - name: Sinking Doesmaga
     level: 30
     rowId: 65997
     questId: ClsAcn300_00461
-    genre: Arcanist Quests
+    genre:
+      id: '164'
+      name: Arcanist Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -285,23 +804,115 @@ quests:
       - location: Limsa Lominsa Lower Decks
         coords: (4.7, 11.4)
         name: Hand over the leather satchel to Thubyrgeim.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 34
       timeLimit: 30
+      id: '53'
     unlocks:
       - id: '172'
         name: Ruin II
         icon: '502'
         type: action
-    partQuestNo: 9
-
-
-
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '30'
+        avg: 12480
+      items:
+        - item:
+            name: Engraved Goatskin Grimoire
+            id: '2160'
+            icon: '33410'
+            ilvl: '30'
+            level: '30'
+            category:
+              id: '10'
+              name: Arcanist's Grimoire
+              icon: '60109'
+          count: 1
+      optional:
+        - item:
+            name: Velveteen Bliaud
+            id: '27669'
+            icon: '42663'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Altered Velveteen Hose
+            id: '27671'
+            icon: '47275'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Velveteen Gloves
+            id: '27670'
+            icon: '44734'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Toadskin Boots
+            id: '27672'
+            icon: '49071'
+            ilvl: '31'
+            level: '31'
+            category:
+              id: '38'
+              name: Feet
+              icon: '60130'
+          count: 1
+          stain:
+            id: '61'
+            name: Sky Blue
+            color: '8630482'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 3
+    partQuestNo: 10
   - name: Austerities of Flame
     level: 30
     rowId: 66627
     questId: JobSmn300_01091
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Limsa Lominsa Lower Decks
@@ -320,9 +931,13 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Return to Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 34
       timeLimit: 30
+      id: '79'
     unlocks:
       - id: '25805'
         name: Summon Ifrit
@@ -330,17 +945,37 @@ quests:
         type: action
     requires:
       - name: Sylph-management
+        link: /quests/msq/realm-reborn/part2
         level: 20
         rowId: 66049
         questId: ManFst304_00513
         genre: Seventh Umbral Era
         icon: '71000'
-    partQuestNo: 10
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '30'
+        avg: 12480
+      items:
+        - item:
+            name: Soul of the Summoner
+            id: '4549'
+            icon: '26010'
+            ilvl: '30'
+            level: '30'
+            category:
+              id: '62'
+              name: Soul Crystal
+              icon: '60157'
+          count: 1
+    partQuestNo: 11
   - name: Austerities of Earth
     level: 35
     rowId: 66628
     questId: JobSmn350_01092
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -356,20 +991,31 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 39
       timeLimit: 30
+      id: '80'
     unlocks:
       - id: '25806'
         name: Summon Titan
         icon: '2755'
         type: action
-    partQuestNo: 11
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '35'
+        avg: 15840
+    partQuestNo: 12
   - name: Shadowing the Summoner
     level: 40
     rowId: 66629
     questId: JobSmn400_01093
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -382,17 +1028,27 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Return to Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     unlocks:
       - id: '3578'
         name: Painflare
         icon: '2681'
         type: action
-    partQuestNo: 12
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '40'
+        avg: 21560
+    partQuestNo: 13
   - name: Allagan Attire
     level: 45
     rowId: 66630
     questId: JobSmn450_01094
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -426,12 +1082,22 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Return to Y'mhitra at Apkallu Falls.
-    partQuestNo: 13
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '45'
+        avg: 11880
+    partQuestNo: 14
   - name: Austerities of Wind
     level: 45
     rowId: 66631
     questId: JobSmn451_01095
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -447,20 +1113,31 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 49
       timeLimit: 30
+      id: '81'
     unlocks:
       - id: '25807'
         name: Summon Garuda
         icon: '2756'
         type: action
-    partQuestNo: 14
+    rewards:
+      xp:
+        factor: 200
+        paramGrowId: '45'
+        avg: 11880
+    partQuestNo: 15
   - name: Primal Burdens
     level: 50
     rowId: 66632
     questId: JobSmn500_01096
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -482,19 +1159,53 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
     soloDuty:
       levelSync: 50
       timeLimit: 30
+      id: '82'
     unlocks:
       - id: 599
         name: Soul Summoner I
         type: achievement
-    partQuestNo: 15
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '50'
+        avg: 46800
+      items:
+        - item:
+            name: Evoker's Doublet
+            id: '3227'
+            icon: '42330'
+            ilvl: '55'
+            level: '50'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+        - item:
+            name: Summoner's Attire Coffer (IL 90)
+            id: '20650'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 16
   - name: A Fitting Tomestone
     level: 50
     rowId: 67636
     questId: JobSmn501_02100
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -510,19 +1221,31 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '1'
+      name: Heavensward
     requires:
       - name: Before the Dawn
+        link: /quests/msq/realm-reborn/part6
         level: 50
         rowId: 65964
         questId: GaiUse616_00428
         genre: Seventh Astral Era
         icon: '71000'
-    partQuestNo: 16
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '50'
+        avg: 46800
+      gil: 1093
+    partQuestNo: 18
   - name: A Matter of Fact
     level: 52
     rowId: 67637
     questId: JobSmn520_02101
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -544,17 +1267,28 @@ quests:
       - location: Ul'dah - Steps of Nald
         coords: (8.7, 9.3)
         name: Speak with Dancing Wolf at the Hall of Flames.
+    expansion:
+      id: '1'
+      name: Heavensward
     unlocks:
       - id: '16510'
         name: Energy Siphon
         icon: '2697'
         type: action
-    partQuestNo: 17
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '52'
+        avg: 48360
+      gil: 1151
+    partQuestNo: 19
   - name: A Miner Negotiation
     level: 54
     rowId: 67638
     questId: JobSmn540_02102
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Ul'dah - Steps of Nald
@@ -573,17 +1307,28 @@ quests:
       - location: Ul'dah - Steps of Nald
         coords: (8.7, 9.3)
         name: Speak with Dancing Wolf at the Hall of Flames.
+    expansion:
+      id: '1'
+      name: Heavensward
     unlocks:
       - id: '3579'
         name: Ruin III
         icon: '2682'
         type: action
-    partQuestNo: 18
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '54'
+        avg: 49920
+      gil: 1047
+    partQuestNo: 20
   - name: Mad, Bad, and Ebon-clad
     level: 56
     rowId: 67639
     questId: JobSmn560_02103
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Ul'dah - Steps of Nald
@@ -605,12 +1350,23 @@ quests:
       - location: Ul'dah - Steps of Nald
         coords: (8.7, 9.3)
         name: Speak with Dancing Wolf at the Hall of Flames.
-    partQuestNo: 19
+    expansion:
+      id: '1'
+      name: Heavensward
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '56'
+        avg: 51480
+      gil: 1009
+    partQuestNo: 21
   - name: I Could Have Tranced All Night
     level: 58
     rowId: 67640
     questId: JobSmn580_02104
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Ul'dah - Steps of Nald
@@ -629,20 +1385,32 @@ quests:
       - location: Ul'dah - Steps of Nald
         coords: (8.7, 9.3)
         name: Speak with Dancing Wolf at the Hall of Flames.
+    expansion:
+      id: '1'
+      name: Heavensward
     soloDuty:
       levelSync: 60
       timeLimit: 30
+      id: '149'
     unlocks:
       - id: '3581'
         name: Dreadwyrm Trance
         icon: '2684'
         type: action
-    partQuestNo: 20
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '58'
+        avg: 53040
+      gil: 1906
+    partQuestNo: 22
   - name: A Flare for the Dramatic
     level: 60
     rowId: 67641
     questId: JobSmn600_02105
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Ul'dah - Steps of Nald
@@ -658,9 +1426,13 @@ quests:
       - location: The Dravanian Hinterlands
         coords: (27.8, 37.1)
         name: Speak with Y'mhitra.
+    expansion:
+      id: '1'
+      name: Heavensward
     soloDuty:
       levelSync: 60
       timeLimit: 30
+      id: '148'
     unlocks:
       - id: '25822'
         name: Astral Flow
@@ -669,12 +1441,32 @@ quests:
       - id: 1148
         name: Soul Summoner II
         type: achievement
-    partQuestNo: 21
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '60'
+        avg: 100000
+      gil: 1633
+      items:
+        - item:
+            name: Caller's Attire Coffer (IL 210)
+            id: '20663'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 23
   - name: A Book with Bite
     level: 60
     rowId: 68161
     questId: JobSmn601_02625
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -696,19 +1488,31 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra in Gridania.
+    expansion:
+      id: '2'
+      name: Stormblood
     requires:
       - name: The Far Edge of Fate
+        link: /quests/msq/heavensward/part4
         level: 60
         rowId: 67895
         questId: HeaVng104_02359
         genre: Post-Dragonsong War
         icon: '71000'
-    partQuestNo: 22
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '60'
+        avg: 100000
+      gil: 1326
+    partQuestNo: 24
   - name: Performing for Prin
     level: 63
     rowId: 68162
     questId: JobSmn630_02626
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -733,12 +1537,23 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra in Gridania.
-    partQuestNo: 23
+    expansion:
+      id: '2'
+      name: Stormblood
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '63'
+        avg: 103000
+      gil: 1625
+    partQuestNo: 25
   - name: An Egi-stential Crisis
     level: 65
     rowId: 68163
     questId: JobSmn650_02627
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -760,15 +1575,27 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra in Gridania.
+    expansion:
+      id: '2'
+      name: Stormblood
     soloDuty:
       levelSync: 67
       timeLimit: 30
-    partQuestNo: 24
+      id: '170'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '65'
+        avg: 105000
+      gil: 2577
+    partQuestNo: 26
   - name: Off the Record
     level: 68
     rowId: 68164
     questId: JobSmn680_02628
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -790,12 +1617,23 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra in Gridania.
-    partQuestNo: 25
+    expansion:
+      id: '2'
+      name: Stormblood
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '68'
+        avg: 108000
+      gil: 1429
+    partQuestNo: 27
   - name: An Art for the Living
     level: 70
     rowId: 68165
     questId: JobSmn700_02629
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71140'
     issuer:
       location: Old Gridania
@@ -820,9 +1658,13 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra in Gridania.
+    expansion:
+      id: '2'
+      name: Stormblood
     soloDuty:
       levelSync: 70
       timeLimit: 30
+      id: '171'
     unlocks:
       - id: '7427'
         name: Summon Bahamut
@@ -831,12 +1673,32 @@ quests:
       - id: 1804
         name: Soul Summoner III
         type: achievement
-    partQuestNo: 26
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '70'
+        avg: 216000
+      gil: 3200
+      items:
+        - item:
+            name: Channeler's Attire Coffer (IL 290)
+            id: '20281'
+            icon: '26509'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+    partQuestNo: 28
   - name: To Be Second Best
     level: 80
     rowId: 69569
     questId: XxbKbc008_04033
-    genre: Summoner Quests
+    genre:
+      id: '184'
+      name: Summoner Quests
     icon: '71020'
     issuer:
       location: Old Gridania
@@ -858,9 +1720,13 @@ quests:
       - location: Old Gridania
         coords: (10.9, 6.3)
         name: Speak with Y'mhitra at Apkallu Falls.
+    expansion:
+      id: '3'
+      name: Shadowbringers
     requires:
       - name: A Tearful Reunion
         level: 80
+        link: /quests/role/shadowbringers/caster
         rowId: 69164
         questId: LucKba451_03628
         genre: Magical Ranged DPS Role Quests (Shadowbringers)
@@ -870,6 +1736,52 @@ quests:
         rowId: 69190
         questId: LucKmf111_03654
         genre: Shadowbringers
+        link: /quests/msq/shadowbringers/part2
         icon: '71000'
-    partQuestNo: 27
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '80'
+        avg: 448800
+      gil: 2052
+      items:
+        - item:
+            name: Heavens' Eye Materia VII
+            id: '25187'
+            icon: '20274'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+        - item:
+            name: Savage Aim Materia VII
+            id: '25188'
+            icon: '20274'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+        - item:
+            name: Savage Might Materia VII
+            id: '25189'
+            icon: '20274'
+            ilvl: '420'
+            level: '1'
+            category:
+              id: '58'
+              name: Materia
+              icon: '60150'
+          count: 1
+    partQuestNo: 29
+genre:
+  genreId: '184'
+  name: Summoner Quests
+
+
 ---
