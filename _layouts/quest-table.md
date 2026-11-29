@@ -216,14 +216,11 @@ function updateRows() {
 
     const levelTd = document.getElementById(`level-${row.dataset.rowid}`)
     const quest_xp = Number(levelTd.dataset.xp)
-    levelTd.setAttribute('title', `${xp.toLocaleString()} XP`)
+    levelTd.setAttribute('title', `${quest_xp.toLocaleString()} XP`)
 
     if (isFinished) {
         row.classList.add("is-finished")
         checkbox.checked = true
-        if (quest_xp) {
-          xp += quest_xp
-        }
     } else {
         row.classList.remove("is-finished")
         checkbox.checked = false
