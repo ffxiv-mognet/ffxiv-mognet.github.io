@@ -974,101 +974,184 @@ quests:
       gil: 1025
       currency:
         item:
-          '#': '21'
-          Singular: Serpent Seal
-          Plural: Serpent Seals
-          Description: Grand Company currency printed and distributed by the Order
-            of the Twin Adder.
-          Name: Serpent Seal
-          Adjective: '0'
-          PossessivePronoun: '0'
-          StartsWithVowel: '0'
-          Countability: '1'
-          Pronoun: '0'
-          Article: '0'
-          ModelMain: '0'
-          ModelSub: '0'
-          DamagePhys: '0'
-          DamageMag: '0'
-          Delayms: '0'
-          BlockRate: '0'
-          Block: '0'
-          DefensePhys: '0'
-          DefenseMag: '0'
-          BaseParamValue[0]: '0'
-          BaseParamValue[1]: '0'
-          BaseParamValue[2]: '0'
-          BaseParamValue[3]: '0'
-          BaseParamValue[4]: '0'
-          BaseParamValue[5]: '0'
-          BaseParamValueSpecial[0]: '0'
-          BaseParamValueSpecial[1]: '0'
-          BaseParamValueSpecial[2]: '0'
-          BaseParamValueSpecial[3]: '0'
-          BaseParamValueSpecial[4]: '0'
-          BaseParamValueSpecial[5]: '0'
-          LevelEquip: '1'
-          RequiredPvpRank: '0'
-          EquipRestriction: '0'
-          ClassJobCategory: '0'
-          GrandCompany: '0'
-          ItemSeries: '0'
-          BaseParamModifier: '0'
-          ClassJobUse: '0'
-          DamagePhysType: '0'
-          DefaultActionRange: '0'
-          BaseParam[0]: '0'
-          BaseParam[1]: '0'
-          BaseParam[2]: '0'
-          BaseParam[3]: '0'
-          BaseParam[4]: '0'
-          BaseParam[5]: '0'
-          ItemSpecialBonus: '0'
-          ItemSpecialBonusParam: '0'
-          BaseParamSpecial[0]: '0'
-          BaseParamSpecial[1]: '0'
-          BaseParamSpecial[2]: '0'
-          BaseParamSpecial[3]: '0'
-          BaseParamSpecial[4]: '0'
-          BaseParamSpecial[5]: '0'
-          MaterializeType: '0'
-          MateriaSlotCount: '0'
-          SubStatCategory: '0'
-          IsAdvancedMeldingPermitted: 'False'
-          IsPvP: 'False'
-          IsGlamorous: 'False'
-          AdditionalData: '0'
-          StackSize: '200000'
-          PriceMid: '1'
-          PriceLow: '0'
-          ItemRepair: '0'
-          ItemGlamour: '0'
-          Icon: '65005'
-          LevelItem: '1'
-          SubcategorySort: '0'
-          ItemAction: '0'
-          Cooldowns: '0'
-          Desynth: '0'
-          AetherialReduce: '0'
-          Rarity: '1'
-          FilterGroup: '16'
-          ItemUICategory: '63'
-          ItemSearchCategory: '0'
-          EquipSlotCategory: '0'
-          ItemSortCategory: '3'
-          DyeCount: '0'
-          CastTimeSeconds: '2'
-          ClassJobRepair: '0'
-          IsUnique: 'False'
-          IsUntradable: 'False'
-          IsIndisposable: 'False'
-          Lot: 'False'
-          CanBeHq: 'False'
-          IsCrestWorthy: 'False'
-          IsCollectable: 'False'
-          AlwaysCollectable: 'False'
+          id: '21'
+          name: Serpent Seal
+          plural: Serpent Seals
+          icon: '65005'
         count: 300
     partQuestNo: 18
+  - name: The Company You Keep (Maelstrom)
+    level: 20
+    rowId: 66217
+    questId: ManSea302_00681
+    genre:
+      id: '1'
+      name: Seventh Umbral Era
+    icon: '71000'
+    issuer:
+      location: The Waking Sands
+      coords: (6.8, 6.2)
+      name: storm officer
+    steps:
+      - location: Limsa Lominsa Upper Decks
+        coords: (13.1, 12.7)
+        name: Speak with the personnel officer at Maelstrom Command.
+      - location: Lower La Noscea
+        coords: (29.2, 14.5)
+        name: Head to Cedarwood and determine the fate of the airship and its crew.
+      - location: Limsa Lominsa Upper Decks
+        coords: (13.1, 12.7)
+        name: Speak with the personnel officer at Maelstrom Command.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    soloDuty:
+      levelSync: 24
+      timeLimit: 30
+      id: '48'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      items:
+        - item:
+            name: Standard Spectrum Dye
+            id: '52254'
+            icon: '22811'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '55'
+              name: Dye
+              icon: '60147'
+          count: 3
+    partQuestNo: 17
+  - name: Till Sea Swallows All
+    level: 20
+    rowId: 66220
+    questId: ManSea303_00684
+    genre:
+      id: '1'
+      name: Seventh Umbral Era
+    icon: '71000'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (13.1, 12.7)
+      name: storm personnel officer
+    steps:
+      - location: The Waking Sands
+        coords: (6.5, 6.0)
+        name: Speak with the Scion of the Seventh Dawn at the Waking Sands.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      gil: 1025
+      currency:
+        item:
+          id: '20'
+          name: Storm Seal
+          plural: Storm Seals
+          icon: '65004'
+        count: 300
+    partQuestNo: 18
+  - name: The Company You Keep (Immortal Flames)
+    level: 20
+    rowId: 66218
+    questId: ManWil302_00682
+    genre:
+      id: '1'
+      name: Seventh Umbral Era
+    icon: '71000'
+    issuer:
+      location: The Waking Sands
+      coords: (6.8, 6.2)
+      name: flame officer
+    steps:
+      - location: Ul'dah - Steps of Nald
+        coords: (8.3, 9.1)
+        name: Speak with the personnel officer at the Hall of Flames.
+      - location: Western Thanalan
+        coords: (24.7, 20.5)
+        name: Head to Horizon's Edge and determine the fate of the airship and its
+          crew.
+      - location: Ul'dah - Steps of Nald
+        coords: (8.3, 9.1)
+        name: Speak with the personnel officer at the Hall of Flames.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    soloDuty:
+      levelSync: 24
+      timeLimit: 30
+      id: '47'
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      items:
+        - item:
+            name: Standard Spectrum Dye
+            id: '52254'
+            icon: '22811'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '55'
+              name: Dye
+              icon: '60147'
+          count: 3
+    partQuestNo: 17
+  - name: For Coin and Country
+    level: 20
+    rowId: 66221
+    questId: ManWil303_00685
+    genre:
+      id: '1'
+      name: Seventh Umbral Era
+    icon: '71000'
+    issuer:
+      location: Ul'dah - Steps of Nald
+      coords: (8.3, 9.1)
+      name: flame personnel officer
+    steps:
+      - location: The Waking Sands
+        coords: (6.5, 6.0)
+        name: Speak with the Scion of the Seventh Dawn at the Waking Sands.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '20'
+        avg: 6960
+      gil: 1025
+      currency:
+        item:
+          id: '22'
+          name: Flame Seal
+          plural: Flame Seals
+          icon: '65006'
+        count: 300
+    partQuestNo: 18
+
+
+
+
+
+
+
+
+
+
+
   - name: Sylph-management
     level: 20
     rowId: 66049
@@ -1089,6 +1172,12 @@ quests:
       id: '0'
       name: A Realm Reborn
     requires:
+      - name: Wood's Will Be Done
+        level: 20
+        rowId: 66219
+        questId: ManFst303_00683
+        genre: Seventh Umbral Era
+        icon: '71000'
       - name: Till Sea Swallows All
         level: 20
         rowId: 66220
