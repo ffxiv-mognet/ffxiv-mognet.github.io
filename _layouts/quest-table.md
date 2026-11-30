@@ -33,7 +33,7 @@ layout: with-nav
       </thead>
       <tbody>
         {% for quest in page.quests %}
-        <tr class="quest-row" data-rowid="{{quest.rowId}}" >
+        <tr class="quest-row" data-rowid="{{quest.rowId}}" data-nonsequential="{{quest.nonsequential}}">
           <td>
             <label class="checkbox">
               <input 
@@ -291,8 +291,6 @@ function handleQuestChecked(rowId) {
   const row = document.querySelector(`[data-rowid="${rowId}"]`)
   const checkbox = document.getElementById(`completed-${rowId}`)
 
-  const nodes = [row]
-
   {% if page.nonsequential %}
   const extra = []
   {% else %}
@@ -301,8 +299,12 @@ function handleQuestChecked(rowId) {
     : getAllNextSiblings(row)
   {% endif %}
   
-  for (var node of nodes.concat(extra)) {
-    setQuestFinished(node.dataset.rowid, checkbox.checked)
+  setQuestFinished(row.dataset.rowid, checkbox.checked)
+  if (row.dataset.nonsequential != "true") {
+    for (var node of extra) {
+      if (node.dataset.nonsequential == "true") continue;
+      setQuestFinished(node.dataset.rowid, checkbox.checked)
+    }
   }
 
   updateRows();

@@ -118,6 +118,331 @@ quests:
               icon: '60153'
           count: 1
     partQuestNo: 2
+
+  - name: A Good Adventurer Is Hard to Find
+    level: 1
+    rowId: 65537
+    questId: SubFst010_00001
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71020'
+    issuer:
+      location: New Gridania
+      coords: (12.2, 12.2)
+      name: Bernadette
+    steps:
+      - location: New Gridania
+        coords: (15.2, 12.3)
+        name: Speak with Chansteloup.
+    nonsequential: true
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 50
+        paramGrowId: '1'
+        avg: 50
+      items:
+        - item:
+            name: Potion
+            id: '4551'
+            icon: '20601'
+            ilvl: '10'
+            level: '1'
+            category:
+              id: '44'
+              name: Medicine
+              icon: '60136'
+          count: 2
+  - name: Population Control
+    level: 1
+    nonsequential: true
+    rowId: 65573
+    questId: SubFst011_00037
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71020'
+    issuer:
+      location: New Gridania
+      coords: (15.2, 12.3)
+      name: Chansteloup
+    steps:
+      - location: Central Shroud
+        coords: (24.2, 18.0)
+        name: Slay forest funguars.
+      - location: New Gridania
+        coords: (15.2, 12.3)
+        name: Report to Chansteloup.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: A Good Adventurer Is Hard to Find
+        level: 1
+        rowId: 65537
+        questId: SubFst010_00001
+        genre: Gridanian Sidequests
+        icon: '71020'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '1'
+        avg: 100
+      optional:
+        - item:
+            name: Leather Eyepatch
+            id: '2653'
+            icon: '40914'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '74'
+            name: Midnight Blue
+            color: '1579319'
+        - item:
+            name: Hempen Hat
+            id: '2655'
+            icon: '41015'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '32'
+            name: Mole Brown
+            color: '6378053'
+        - item:
+            name: Allagan Tin Piece
+            id: '5823'
+            icon: '26001'
+            ilvl: '5'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 4
+  - name: Essential Oil
+    nonsequential: true
+    level: 1
+    rowId: 65567
+    questId: SubFst007_00031
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71020'
+    issuer:
+      location: Old Gridania
+      coords: (6.3, 11.0)
+      name: Braya
+    steps:
+      - location: Central Shroud
+        coords: (22.9, 17.0)
+        name: Obtain scarlet oil from little ladybugs.
+      - location: Old Gridania
+        coords: (6.3, 11.0)
+        name: Deliver the scarlet oil to Braya.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '1'
+        avg: 100
+      optional:
+        - item:
+            name: Fingerless Leather Gloves
+            id: '3530'
+            icon: '44060'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '74'
+            name: Midnight Blue
+            color: '1579319'
+        - item:
+            name: Leather Lightmitts
+            id: '3531'
+            icon: '44065'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '33'
+            name: Loam Brown
+            color: '4141865'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+  - name: A Hard Nut to Crack
+    nonsequential: true
+    level: 3
+    rowId: 65568
+    questId: SubFst008_00032
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71020'
+    issuer:
+      location: New Gridania
+      coords: (12.0, 13.4)
+      name: Tatasosa
+    steps:
+      - location: Old Gridania
+        coords: (7.3, 9.2)
+        name: Speak with Barnabontant.
+      - location: North Shroud
+        coords: (28.4, 28.3)
+        name: Deliver the iron snaffle to Bodwine.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '3'
+        avg: 240
+      optional:
+        - item:
+            name: Hempen Tabard
+            id: '2999'
+            icon: '43042'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '74'
+            name: Midnight Blue
+            color: '1579319'
+        - item:
+            name: Hempen Halfrobe
+            id: '3010'
+            icon: '42150'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '32'
+            name: Mole Brown
+            color: '6378053'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+  - name: Derision of Labor
+    nonsequential: true
+    level: 4
+    rowId: 65570
+    questId: SubFst009_00034
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71020'
+    issuer:
+      location: New Gridania
+      coords: (12.0, 13.5)
+      name: Celestine
+    steps:
+      - location: Central Shroud
+        coords: (23.6, 19.9)
+        name: Deliver the provisions to Tsubh Khamazom.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '4'
+        avg: 260
+      gil: 127
+      optional:
+        - item:
+            name: Hempen Sarouel
+            id: '3311'
+            icon: '45064'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '33'
+            name: Loam Brown
+            color: '4141865'
+        - item:
+            name: Hempen Tights
+            id: '3312'
+            icon: '45079'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '33'
+            name: Loam Brown
+            color: '4141865'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 3
+
+
   - name: Passing Muster
     level: 4
     rowId: 65737
@@ -1250,13 +1575,6 @@ quests:
     expansion:
       id: '0'
       name: A Realm Reborn
-    requires:
-      - name: The Lominsan Envoy
-        level: 14
-        rowId: 66082
-        questId: ManSea200_00546
-        genre: Seventh Umbral Era
-        icon: '71000'
     rewards:
       xp:
         factor: 400
