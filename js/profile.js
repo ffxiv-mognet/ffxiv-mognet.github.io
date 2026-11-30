@@ -12,7 +12,9 @@ function setActiveProfile(profileId) {
 
 function getAllProfiles() {
     const profileIds = deserializeFromStorage(NS_PROFILE, "all", []).filter(it => it)
-    return profileIds.map(loadProfile).filter(it => it)
+    profiles = profileIds.map(loadProfile).filter(it => it)
+    profiles.sort((a,b) => a.characterName.localeCompare(b.characterName))
+    return profiles
 }
 
 function loadProfile(profileId) {
