@@ -15,7 +15,7 @@ brandUrl: /quests
         <span class="subtitle is-4" style="line-height: 3em">&mdash; <a href="/quests">Dawntrail Sidequests</a></span>
     </div>
     <div>
-        <p><a href="lominsa">Lominsan Sidequests</a></p>
+        <p><a href="la-noscean">Lominsan Sidequests</a></p>
         <p><a href="gridania">Gridanian Sidequests</a></p>
         <p><a href="uldah">Ul'Dahn Sidequests</a></p>
         <p><a href="coerthas">Coerthan Sidequests</a></p>

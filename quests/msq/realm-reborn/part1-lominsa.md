@@ -124,6 +124,306 @@ quests:
               icon: '60153'
           count: 1
     partQuestNo: 2
+
+  - name: A Sheepish Request
+    nonsequential: true
+    level: 1
+    rowId: 65652
+    questId: SubSea006_00116
+    genre:
+      id: '112'
+      name: La Noscean Sidequests
+    icon: '71020'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (9.9, 8.4)
+      name: H'lahono
+    steps:
+      - location: Limsa Lominsa Lower Decks
+        coords: (11.6, 11.3)
+        name: Speak with Abylfarr.
+      - location: Middle La Noscea
+        coords: (22.9, 25.2)
+        name: Obtain slices of fresh lamb from lost lambs.
+      - location: Limsa Lominsa Upper Decks
+        coords: (9.9, 8.4)
+        name: Deliver the slices of fresh lamb to H'lahono.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '1'
+        avg: 100
+      optional:
+        - item:
+            name: Fingerless Leather Gloves
+            id: '3530'
+            icon: '44060'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Leather Lightmitts
+            id: '3531'
+            icon: '44065'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '20'
+            name: Russet Brown
+            color: '5188895'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+  - name: The Rats in the Wharf
+    nonsequential: true
+    level: 1
+    rowId: 66197
+    questId: SubSea013_00661
+    genre:
+      id: '112'
+      name: La Noscean Sidequests
+    icon: '71020'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (10.6, 15.4)
+      name: H'naanza
+    steps:
+      - location: Lower La Noscea
+        coords: (21.7, 23.7)
+        name: Slay wharf rats.
+      - location: Limsa Lominsa Upper Decks
+        coords: (11.6, 11.1)
+        name: Report to Baderon.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '1'
+        avg: 100
+      optional:
+        - item:
+            name: Leather Eyepatch
+            id: '2653'
+            icon: '40914'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Hempen Hat
+            id: '2655'
+            icon: '41015'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '75'
+            name: Shadow Blue
+            color: '3618631'
+        - item:
+            name: Allagan Tin Piece
+            id: '5823'
+            icon: '26001'
+            ilvl: '5'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 4
+  - name: Glory Days
+    nonsequential: true
+    level: 1
+    rowId: 65658
+    questId: SubSea012_00122
+    genre:
+      id: '112'
+      name: La Noscean Sidequests
+    icon: '71020'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (11.1, 11.0)
+      name: S'dhodjbi
+    steps:
+      - location: Limsa Lominsa Upper Decks
+        coords: (11.8, 14.7)
+        name: Speak with Klindrael.
+      - location: Lower La Noscea
+        coords: (25.3, 22.5)
+        name: Slay aureliae.
+      - location: Limsa Lominsa Upper Decks
+        coords: (11.6, 11.1)
+        name: Deliver the aurelia umbrellas to Baderon.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: Close to Home
+        level: 1
+        rowId: 65644
+        questId: ManSea002_00108
+        genre: Seventh Umbral Era
+        icon: '71000'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '1'
+        avg: 100
+      optional:
+        - item:
+            name: Hempen Tabard
+            id: '2999'
+            icon: '43042'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Hempen Halfrobe
+            id: '3010'
+            icon: '42150'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '75'
+            name: Shadow Blue
+            color: '3618631'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+  - name: Fool Me Once
+    nonsequential: true
+    level: 4
+    rowId: 66199
+    questId: SubSea015_00663
+    genre:
+      id: '112'
+      name: La Noscean Sidequests
+    icon: '71020'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (11.4, 11.3)
+      name: Niniya
+    steps:
+      - location: Lower La Noscea
+        coords: (27.0, 22.1)
+        name: Speak with Ancreta at the Eyes.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: Close to Home
+        level: 1
+        rowId: 65644
+        questId: ManSea002_00108
+        genre: Seventh Umbral Era
+        icon: '71000'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '4'
+        avg: 260
+      optional:
+        - item:
+            name: Hempen Sarouel
+            id: '3311'
+            icon: '45064'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '32'
+            name: Mole Brown
+            color: '6378053'
+        - item:
+            name: Hempen Tights
+            id: '3312'
+            icon: '45079'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '20'
+            name: Russet Brown
+            color: '5188895'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 3
+
+
   - name: Dressed to Call
     level: 4
     rowId: 65999

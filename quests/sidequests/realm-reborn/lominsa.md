@@ -774,12 +774,6 @@ quests:
         questId: ManSea002_00108
         genre: Seventh Umbral Era
         icon: '71000'
-      - name: Close to Home
-        level: 1
-        rowId: 65645
-        questId: ManSea003_00109
-        genre: Seventh Umbral Era
-        icon: '71000'
     rewards:
       xp:
         factor: 100

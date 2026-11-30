@@ -274,6 +274,302 @@ quests:
               icon: '60146'
           count: 2
     partQuestNo: 5
+
+
+  - name: Beet Red Beetles Beat Red
+    nonsequential: true
+    level: 1
+    rowId: 66107
+    questId: SubWil013_00571
+    genre:
+      id: '114'
+      name: Ul'dahn Sidequests
+    icon: '71020'
+    issuer:
+      location: Ul'dah - Steps of Thal
+      coords: (9.3, 11.6)
+      name: Wolkan
+    steps:
+      - location: Western Thanalan
+        coords: (28.4, 24.9)
+        name: Slay ladybugs in western Thanalan.
+      - location: Ul'dah - Steps of Thal
+        coords: (9.3, 11.6)
+        name: Report to Wolkan at the Gladiators' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 35
+        paramGrowId: '1'
+        avg: 35
+      optional:
+        - item:
+            name: Fingerless Leather Gloves
+            id: '3530'
+            icon: '44060'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Leather Lightmitts
+            id: '3531'
+            icon: '44065'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '37'
+              name: Hands
+              icon: '60129'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+  - name: In the Name of Science
+    nonsequential: true
+    level: 1
+    rowId: 66108
+    questId: SubWil014_00572
+    genre:
+      id: '114'
+      name: Ul'dahn Sidequests
+    icon: '71020'
+    issuer:
+      location: Ul'dah - Steps of Nald
+      coords: (7.3, 12.4)
+      name: Erasmus
+    steps:
+      - location: Western Thanalan
+        coords: (29.4, 24.4)
+        name: Collect bottles of marmot blood.
+      - location: Ul'dah - Steps of Nald
+        coords: (7.3, 12.4)
+        name: Report back to Erasmus at the Thaumaturges' Guild.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 35
+        paramGrowId: '1'
+        avg: 35
+      optional:
+        - item:
+            name: Leather Eyepatch
+            id: '2653'
+            icon: '40914'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '20'
+            name: Russet Brown
+            color: '5188895'
+        - item:
+            name: Hempen Hat
+            id: '2655'
+            icon: '41015'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '34'
+              name: Head
+              icon: '60124'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Allagan Tin Piece
+            id: '5823'
+            icon: '26001'
+            ilvl: '5'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 4
+
+  - name: Fantastic Voyage
+    nonsequential: true
+    level: 4
+    rowId: 65925
+    questId: SubWil028_00389
+    genre:
+      id: '114'
+      name: Ul'dahn Sidequests
+    icon: '71020'
+    issuer:
+      location: Ul'dah - Steps of Nald
+      coords: (11.6, 9.0)
+      name: Kekezani
+    steps:
+      - location: Central Thanalan
+        coords: (23.2, 27.9)
+        name: Deliver the timetable to Giginasu at the Ul'dah Dispatch Yard.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: Close to Home
+        level: 1
+        rowId: 66104
+        questId: ManWil002_00568
+        genre: Seventh Umbral Era
+        icon: '71000'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '4'
+        avg: 260
+      optional:
+        - item:
+            name: Hempen Sarouel
+            id: '3311'
+            icon: '45064'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '6'
+            name: Soot Black
+            color: '2828579'
+        - item:
+            name: Hempen Tights
+            id: '3312'
+            icon: '45079'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '36'
+              name: Legs
+              icon: '60128'
+          count: 1
+          stain:
+            id: '32'
+            name: Mole Brown
+            color: '6378053'
+        - item:
+            name: Allagan Silver Piece
+            id: '5825'
+            icon: '26001'
+            ilvl: '25'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 3
+  - name: Catch Your Breath
+    nonsequential: true
+    level: 4
+    rowId: 65926
+    questId: SubWil029_00390
+    genre:
+      id: '114'
+      name: Ul'dahn Sidequests
+    icon: '71020'
+    issuer:
+      location: Ul'dah - Steps of Nald
+      coords: (11.5, 9.1)
+      name: Botulf
+    steps:
+      - location: Ul'dah - Steps of Nald
+        coords: (7.7, 11.0)
+        name: Speak with Mimishu.
+      - location: Western Thanalan
+        coords: (25.9, 24.3)
+        name: Deliver to Oswell the package to Horizon.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: Close to Home
+        level: 1
+        rowId: 66104
+        questId: ManWil002_00568
+        genre: Seventh Umbral Era
+        icon: '71000'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '4'
+        avg: 260
+      optional:
+        - item:
+            name: Hempen Tabard
+            id: '2999'
+            icon: '43042'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '35'
+            name: Ul Brown
+            color: '12034928'
+        - item:
+            name: Hempen Halfrobe
+            id: '3010'
+            icon: '42150'
+            ilvl: '5'
+            level: '5'
+            category:
+              id: '35'
+              name: Body
+              icon: '60126'
+          count: 1
+          stain:
+            id: '11'
+            name: Rust Red
+            color: '6431239'
+        - item:
+            name: Allagan Bronze Piece
+            id: '5824'
+            icon: '26001'
+            ilvl: '15'
+            level: '1'
+            category:
+              id: '61'
+              name: Miscellany
+              icon: '60153'
+          count: 1
+
+
   - name: Prudence at This Junction
     level: 4
     rowId: 69388

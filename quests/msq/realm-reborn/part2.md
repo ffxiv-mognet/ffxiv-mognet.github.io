@@ -6,7 +6,7 @@ partChapterNo: 1
 title: A Realm Reborn - Part 2
 permalink: /quests/msq/realm-reborn/part2
 links:
-  previous: /quests/msq/realm-reborn/part2
+  previous: /quests
   next: /quests/msq/realm-reborn/part3
 quests:
   - name: It's Probably Pirates
@@ -52,12 +52,6 @@ quests:
         level: 14
         rowId: 66209
         questId: SubFst102_00673
-        genre: Seventh Umbral Era
-        icon: '71000'
-      - name: Call of the Sea
-        level: 14
-        rowId: 66210
-        questId: SubWil141_00674
         genre: Seventh Umbral Era
         icon: '71000'
     rewards:
@@ -900,6 +894,7 @@ quests:
       gil: 968
     partQuestNo: 16
   - name: The Company You Keep (Twin Adder)
+    nonsequential: true
     level: 20
     rowId: 66216
     questId: ManFst302_00680
@@ -946,8 +941,8 @@ quests:
               name: Dye
               icon: '60147'
           count: 3
-    partQuestNo: 17
   - name: Wood's Will Be Done
+    nonsequential: true
     level: 20
     rowId: 66219
     questId: ManFst303_00683
@@ -979,8 +974,50 @@ quests:
           plural: Serpent Seals
           icon: '65005'
         count: 300
-    partQuestNo: 18
+  - name: My Little Chocobo (Twin Adder)
+    level: 20
+    rowId: 66236
+    questId: SubFst120_00700
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71140'
+    issuer:
+      location: New Gridania
+      coords: (9.7, 11.1)
+      name: Vorsaile Heuloix
+    steps:
+      - location: New Gridania
+        coords: (11.8, 12.6)
+        name: Present a Serpent Chocobo Issuance to Cingur.
+      - location: New Gridania
+        coords: (11.9, 12.6)
+        name: Name your chocobo.
+      - location: New Gridania
+        coords: (11.8, 12.6)
+        name: Speak with Cingur.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '20'
+        avg: 1740
+      items:
+        - item:
+            name: Chocobo Whistle
+            id: '6001'
+            icon: '26012'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '63'
+              name: Other
+              icon: '60159'
+          count: 1
   - name: The Company You Keep (Maelstrom)
+    nonsequential: true
     level: 20
     rowId: 66217
     questId: ManSea302_00681
@@ -1026,8 +1063,8 @@ quests:
               name: Dye
               icon: '60147'
           count: 3
-    partQuestNo: 17
   - name: Till Sea Swallows All
+    nonsequential: true
     level: 20
     rowId: 66220
     questId: ManSea303_00684
@@ -1059,8 +1096,55 @@ quests:
           plural: Storm Seals
           icon: '65004'
         count: 300
-    partQuestNo: 18
+  - name: My Little Chocobo (Maelstrom)
+    nonsequential: true
+    level: 20
+    rowId: 66237
+    questId: SubSea910_00701
+    genre:
+      id: '112'
+      name: La Noscean Sidequests
+    icon: '71140'
+    issuer:
+      location: Limsa Lominsa Upper Decks
+      coords: (13.2, 12.8)
+      name: R'ashaht Rhiki
+    steps:
+      - location: Limsa Lominsa Lower Decks
+        coords: (12.1, 11.0)
+        name: Present a Storm Chocobo Issuance to Fraegeim.
+      - location: Limsa Lominsa Lower Decks
+        coords: (12.2, 11.1)
+        name: Name your chocobo.
+      - location: Limsa Lominsa Lower Decks
+        coords: (12.1, 11.0)
+        name: Speak with Fraegeim.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    unlocks:
+      - id: 590
+        name: My Little Chocobo
+        type: achievement
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '20'
+        avg: 1740
+      items:
+        - item:
+            name: Chocobo Whistle
+            id: '6001'
+            icon: '26012'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '63'
+              name: Other
+              icon: '60159'
+          count: 1
   - name: The Company You Keep (Immortal Flames)
+    nonsequential: true
     level: 20
     rowId: 66218
     questId: ManWil302_00682
@@ -1107,8 +1191,8 @@ quests:
               name: Dye
               icon: '60147'
           count: 3
-    partQuestNo: 17
   - name: For Coin and Country
+    nonsequential: true
     level: 20
     rowId: 66221
     questId: ManWil303_00685
@@ -1140,16 +1224,48 @@ quests:
           plural: Flame Seals
           icon: '65006'
         count: 300
-    partQuestNo: 18
-
-
-
-
-
-
-
-
-
+  - name: My Little Chocobo (Immortal Flames)
+    level: 20
+    rowId: 66238
+    questId: SubWil160_00702
+    genre:
+      id: '114'
+      name: Ul'dahn Sidequests
+    icon: '71140'
+    issuer:
+      location: Ul'dah - Steps of Nald
+      coords: (8.4, 8.9)
+      name: Swift
+    steps:
+      - location: Ul'dah - Steps of Nald
+        coords: (12.3, 8.3)
+        name: Present a Flame Chocobo Issuance to Mimigun.
+      - location: Ul'dah - Steps of Nald
+        coords: (12.2, 8.4)
+        name: Name your chocobo.
+      - location: Ul'dah - Steps of Nald
+        coords: (12.3, 8.3)
+        name: Speak with Mimigun.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '20'
+        avg: 1740
+      items:
+        - item:
+            name: Chocobo Whistle
+            id: '6001'
+            icon: '26012'
+            ilvl: '1'
+            level: '1'
+            category:
+              id: '63'
+              name: Other
+              icon: '60159'
+          count: 1
 
 
   - name: Sylph-management
@@ -1197,6 +1313,66 @@ quests:
         avg: 6960
       gil: 1245
     partQuestNo: 19
+
+  - name: My Feisty Little Chocobo
+    nonsequential: true
+    level: 30
+    rowId: 66698
+    questId: SubFst911_01162
+    genre:
+      id: '113'
+      name: Gridanian Sidequests
+    icon: '71140'
+    issuer:
+      location: South Shroud
+      coords: (17.1, 28.2)
+      name: Docette
+    steps:
+      - location: Central Shroud
+        coords: (20.2, 21.6)
+        name: Speak with Luquelot at Bentbranch Meadows.
+      - location: Central Shroud
+        coords: (20.4, 20.7)
+        name: Obtain a fresh bunch of gysahl greens.
+      - location: Central Shroud
+        coords: (20.2, 21.6)
+        name: Deliver gysahl greens to Luquelot.
+      - location: Central Shroud
+        coords: (16.1, 20.1)
+        name: Dispatch brood ziz with your companion.
+      - location: Central Shroud
+        coords: (20.2, 21.6)
+        name: Report to Luquelot.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    requires:
+      - name: My Little Chocobo (Twin Adder)
+        level: 20
+        rowId: 66236
+        questId: SubFst120_00700
+        genre: Gridanian Sidequests
+        icon: '71140'
+      - name: My Little Chocobo (Maelstrom)
+        level: 20
+        rowId: 66237
+        questId: SubSea910_00701
+        genre: La Noscean Sidequests
+        icon: '71140'
+      - name: My Little Chocobo (Immortal Flames)
+        level: 20
+        rowId: 66238
+        questId: SubWil160_00702
+        genre: Ul'dahn Sidequests
+        icon: '71140'
+    rewards:
+      xp:
+        factor: 100
+        paramGrowId: '30'
+        avg: 3120
+
+
+
   - name: We Come in Peace
     level: 20
     rowId: 69392

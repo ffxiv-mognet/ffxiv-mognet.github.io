@@ -719,18 +719,6 @@ quests:
         questId: ManWil002_00568
         genre: Seventh Umbral Era
         icon: '71000'
-      - name: Close to Home
-        level: 1
-        rowId: 66105
-        questId: ManWil003_00569
-        genre: Seventh Umbral Era
-        icon: '71000'
-      - name: Close to Home
-        level: 1
-        rowId: 66106
-        questId: ManWil004_00570
-        genre: Seventh Umbral Era
-        icon: '71000'
     rewards:
       xp:
         factor: 100
@@ -805,18 +793,6 @@ quests:
         level: 1
         rowId: 66104
         questId: ManWil002_00568
-        genre: Seventh Umbral Era
-        icon: '71000'
-      - name: Close to Home
-        level: 1
-        rowId: 66105
-        questId: ManWil003_00569
-        genre: Seventh Umbral Era
-        icon: '71000'
-      - name: Close to Home
-        level: 1
-        rowId: 66106
-        questId: ManWil004_00570
         genre: Seventh Umbral Era
         icon: '71000'
     rewards:
