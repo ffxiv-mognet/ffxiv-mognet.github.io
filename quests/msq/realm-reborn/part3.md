@@ -943,6 +943,7 @@ quests:
       gil: 1544
     partQuestNo: 17
   - name: Seeing Eye to Winged Eye
+    nonsequential: true
     level: 28
     rowId: 66322
     questId: GaiUsa802_00786
@@ -971,6 +972,40 @@ quests:
         avg: 11100
       gil: 1320
     partQuestNo: 18
+  - name: Rock of Rancor
+    nonsequential: true
+    level: 28
+    rowId: 66323
+    questId: GaiUsa803_00787
+    genre:
+      id: '1'
+      name: Seventh Umbral Era
+    icon: '71000'
+    issuer:
+      location: North Shroud
+      coords: (21.8, 26.7)
+      name: Aideen
+    steps:
+      - location: North Shroud
+        coords: (17.0, 29.4)
+        name: Throw the firesand stick at the rock.
+      - location: North Shroud
+        coords: (16.8, 29.2)
+        name: Gather the lightning-aspected crystals.
+      - location: North Shroud
+        coords: (21.8, 26.7)
+        name: Deliver the lightning-aspected crystals to Aideen.
+    expansion:
+      id: '0'
+      name: A Realm Reborn
+    rewards:
+      xp:
+        factor: 400
+        paramGrowId: '28'
+        avg: 11100
+      gil: 1320
+    partQuestNo: 18
+
   - name: Power of Deduction
     level: 28
     rowId: 66335
@@ -997,6 +1032,12 @@ quests:
       - name: North Shroud
         type: mountspeed
     requires:
+      - name: Seeing Eye to Winged Eye
+        level: 28
+        rowId: 66322
+        questId: GaiUsa802_00786
+        genre: Seventh Umbral Era
+        icon: '71000'
       - name: Rock of Rancor
         level: 28
         rowId: 66323
